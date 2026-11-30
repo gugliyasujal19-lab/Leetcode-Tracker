@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/0387-first-unique-character-in-a-string) |
+| [1512-number-of-good-pairs](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/1512-number-of-good-pairs) |
 ## String
 |  |
 | ------- |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/0387-first-unique-character-in-a-string) |
+| [1512-number-of-good-pairs](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/1512-number-of-good-pairs) |
 ## Array
 |  |
 | ------- |
@@ -40,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/0724-find-pivot-index) |
+| [1512-number-of-good-pairs](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/1512-number-of-good-pairs) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1920-build-array-from-permutation](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/1920-build-array-from-permutation) |
 ## Simulation
@@ -63,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0189-rotate-array](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/0268-missing-number) |
+| [1512-number-of-good-pairs](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/1512-number-of-good-pairs) |
 ## Binary Search
 |  |
 | ------- |
