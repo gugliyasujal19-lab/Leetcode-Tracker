@@ -6,14 +6,10 @@ public:
         for(char ch : address)
         {
             if(ch == '.')
-            {
                 str += "[.]";
-            }
 
             else
-            {
                 str+= ch;
-            }
         }
         return str;
         
