@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/0724-find-pivot-index) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/1512-number-of-good-pairs) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/1913-maximum-product-difference-between-two-pairs) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/0414-third-maximum-number) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/1913-maximum-product-difference-between-two-pairs) |
 ## Two Pointers
 |  |
@@ -114,4 +116,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/1913-maximum-product-difference-between-two-pairs) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gugliyasujal19-lab/Leetcode-Tracker/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 <!---LeetCode Topics End-->
